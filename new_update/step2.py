@@ -1,21 +1,21 @@
 import json, re, glob, os
 
-remove = glob.glob("*.srt")[0]
+# ---------------------------------------------------------------- input detect
+all_srts = glob.glob("*.srt")
 
-if remove.startswith("hindi"):
-	os.remove(remove)
+# Remove stale hindi_* output files from previous runs
+for f in all_srts:
+    if f.startswith("hindi"):
+        os.remove(f)
 
-
-name = glob.glob("*.srt")[0]
-OUTPUT_FILENAME = f'hindi_{name}'
-UNTRANSLATED_FILENAME = 'untranslated.txt'
-
-
-srt_files = [f for f in glob.glob("*.srt") if f != OUTPUT_FILENAME]
+srt_files = [f for f in glob.glob("*.srt") if not f.startswith("hindi")]
 if not srt_files:
     raise FileNotFoundError("No input SRT file found!")
 
 file = srt_files[0]
+name = file
+OUTPUT_FILENAME = f'hindi_{name}'
+UNTRANSLATED_FILENAME = 'untranslated.txt'
 db = "sentence_dict.json"
 
 TRAILING_PUNCT_RE = re.compile(r'[.!?,;:…।॥]+\s*$')
@@ -142,10 +142,19 @@ def translate_srt_partial(srt_filename, json_filename, output_filename):
             })
             current_group_times, current_text_parts = [], []
 
-    with open(output_filename, 'w', encoding='utf-8') as f:
-        for i, item in enumerate(sentences, 1):
-            f.write(f"{i}\n{item['start']} --> {item['end']}\n{item['text']}\n\n")
+    # --------------------------------------------------- output SRT (conditional)
+    if full_count or partial_count:
+        with open(output_filename, 'w', encoding='utf-8') as f:
+            for i, item in enumerate(sentences, 1):
+                f.write(f"{i}\n{item['start']} --> {item['end']}\n{item['text']}\n\n")
+    else:
+        if os.path.exists(output_filename):
+            os.remove(output_filename)
+            print(f"Nothing translated — removed stale {output_filename}.")
+        else:
+            print(f"Nothing translated — skipping creation of {output_filename}.")
 
+    # ------------------------------------------- untranslated.txt (always run)
     seen, unique = set(), []
     for s in pending_sentences:
         if s not in seen:

@@ -175,13 +175,6 @@ def clean_and_update_txt_files(txt_files):
             for line in new_file_lines:
                 f.write(line + "\n")
 
-        # --- Lines still waiting for Hindi stay inside untranslated.txt ---
-        if os.path.basename(file_path) == "untranslated.txt":
-            with open(file_path, "a", encoding="utf-8") as f:
-                for line in unpaired:
-                    f.write(line + "\n\n")
-            unpaired = []
-
         # --- Record unpaired lines for unpaired.txt (NOT written back to source) ---
         for line in unpaired:
             incomplete_report.append((file_path, line))
@@ -203,24 +196,17 @@ def clean_and_update_txt_files(txt_files):
         seen_unpaired.add(key)
         unpaired_unique.append(line)
 
-    # --- Add new unpaired lines to the end of unpaired.txt ---
-    old_text = ""
-    if os.path.exists(UNPAIRED_FILENAME):
-        with open(UNPAIRED_FILENAME, "r", encoding="utf-8-sig") as f:
-            old_text = f.read().strip()
-
-    old_keys = {l.strip().lower() for l in old_text.splitlines() if l.strip()}
-    new_lines = [l for l in unpaired_unique
-                 if l.strip().lower() not in old_keys]
-
-    if new_lines:
-        parts = [old_text] if old_text else []
-        parts.extend(new_lines)
+    # --- Write unpaired.txt only if there is something to write ---
+    if unpaired_unique:
         with open(UNPAIRED_FILENAME, "w", encoding="utf-8") as f:
-            f.write("\n\n".join(parts) + "\n")
-        print(f"Added {len(new_lines)} new line(s) to {UNPAIRED_FILENAME}")
+            f.write("\n\n".join(unpaired_unique))
+            f.write("\n")
+        print(
+            f"Unpaired sentences saved to: {UNPAIRED_FILENAME} "
+            f"({len(unpaired_unique)} unique, {len(incomplete_report)} total)"
+        )
     else:
-        print("No new unpaired sentences to add.")
+        print("No unpaired sentences found. Skipping unpaired.txt.")
 
     return len(unpaired_unique)
 
@@ -262,14 +248,7 @@ def main():
 
     if not input_files:
         print(f"No .txt files found in '{DEFAULT_INPUT_DIR}/'.")
-        return
-
-    # Leave untranslated.txt untouched until Hindi lines are added to it
-    for path in list(input_files):
-        if os.path.basename(path) == "untranslated.txt":
-            with open(path, "r", encoding="utf-8") as f:
-                if not looks_hindi(f.read()):
-                    input_files.remove(path)
+        sys.exit(1)
 
     # Step 1: Clean text files + write unpaired.txt (if any)
     unpaired_count = clean_and_update_txt_files(input_files)
@@ -282,12 +261,6 @@ def main():
 
     for path in input_files:
         pairs, _ = extract_pairs_from_file(path)
-        if os.path.basename(path) == "untranslated.txt":
-            # Save only real English + Hindi pairs from this file
-            with open(path, "r", encoding="utf-8") as f:
-                lines = [l.strip() for l in f if l.strip()]
-            pairs = {a: b for a, b in smart_pair(lines)[0]
-                     if looks_english(a) and looks_hindi(b)}
         for english, hindi in pairs.items():
             if english in combined:
                 duplicate_count += 1
