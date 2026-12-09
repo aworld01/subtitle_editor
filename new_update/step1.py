@@ -15,7 +15,7 @@ import os
 import re
 import shutil
 
-DEFAULT_INPUT_DIR = "."
+DEFAULT_INPUT_DIR = "./Need for subtitles"
 UNPAIRED_FILENAME = "unpaired.txt"
 # Sentences still waiting for Hindi (written by step2.py)
 UNTRANSLATED_FILENAME = "untranslated.txt"
