@@ -16,6 +16,7 @@ file = srt_files[0]
 name = file
 OUTPUT_FILENAME = f'hindi_{name}'
 UNTRANSLATED_FILENAME = 'untranslated.txt'
+PARTIAL_FILENAME = 'partially_translated.txt'
 db = "sentence_dict.json"
 
 TRAILING_PUNCT_RE = re.compile(r'[.!?,;:…।॥]+\s*$')
@@ -92,6 +93,7 @@ def translate_srt_partial(srt_filename, json_filename, output_filename):
             })
 
     sentences, pending_sentences = [], []
+    partial_items = []   # (english, partly translated) pairs
     full_count = partial_count = none_count = 0
     current_group_times, current_text_parts = [], []
 
@@ -130,6 +132,7 @@ def translate_srt_partial(srt_filename, json_filename, output_filename):
             else:
                 if matched:
                     partial_count += 1
+                    partial_items.append((combined, translated_text))
                 else:
                     none_count += 1
                 # Keep the original English sentence for a full Hindi translation
@@ -153,6 +156,19 @@ def translate_srt_partial(srt_filename, json_filename, output_filename):
             print(f"Nothing translated — removed stale {output_filename}.")
         else:
             print(f"Nothing translated — skipping creation of {output_filename}.")
+
+    # ------------------------------- partially_translated.txt (fresh each run)
+    seen_partial, unique_partial = set(), []
+    for en, hi in partial_items:
+        if en not in seen_partial:
+            seen_partial.add(en); unique_partial.append((en, hi))
+
+    if unique_partial:
+        with open(PARTIAL_FILENAME, 'w', encoding='utf-8') as f:
+            for en, hi in unique_partial:
+                f.write(f"EN: {en}\nHI: {hi}\n\n")
+    elif os.path.exists(PARTIAL_FILENAME):
+        os.remove(PARTIAL_FILENAME)
 
     # ------------------------------------------- untranslated.txt (always run)
     seen, unique = set(), []
@@ -178,6 +194,7 @@ def translate_srt_partial(srt_filename, json_filename, output_filename):
     print(f"Fully translated:         {full_count}")
     print(f"Partly translated:        {partial_count}")
     print(f"Not translated:           {none_count}")
+    print(f"Lines in {PARTIAL_FILENAME}: {len(unique_partial)}")
     print(f"New lines added to {UNTRANSLATED_FILENAME}: {len(new_lines)}")
 
 
