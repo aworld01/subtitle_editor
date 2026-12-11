@@ -176,8 +176,11 @@ def translate_srt_partial(srt_filename, json_filename, output_filename):
         if s not in seen:
             seen.add(s); unique.append(s)
 
-    with open(UNTRANSLATED_FILENAME, 'w', encoding='utf-8') as f:
-        f.write('\n\n'.join(unique) + ('\n' if unique else ''))
+    if unique:
+        with open(UNTRANSLATED_FILENAME, 'w', encoding='utf-8') as f:
+            f.write('\n\n'.join(unique) + '\n')
+    elif os.path.exists(UNTRANSLATED_FILENAME):
+        os.remove(UNTRANSLATED_FILENAME)
 
     print(f"Total sentences:          {len(sentences)}")
     print(f"Fully translated:         {full_count}")
