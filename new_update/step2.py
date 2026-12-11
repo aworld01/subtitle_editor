@@ -135,8 +135,8 @@ def translate_srt_partial(srt_filename, json_filename, output_filename):
                     partial_items.append((combined, translated_text))
                 else:
                     none_count += 1
-                # Keep the original English sentence for a full Hindi translation
-                pending_sentences.append(combined)
+                    # Only sentences with no translation at all go to untranslated.txt
+                    pending_sentences.append(combined)
 
             sentences.append({
                 'start': current_group_times[0],
@@ -170,32 +170,21 @@ def translate_srt_partial(srt_filename, json_filename, output_filename):
     elif os.path.exists(PARTIAL_FILENAME):
         os.remove(PARTIAL_FILENAME)
 
-    # ------------------------------------------- untranslated.txt (always run)
+    # ------------------------------- untranslated.txt (fresh each run)
     seen, unique = set(), []
     for s in pending_sentences:
         if s not in seen:
             seen.add(s); unique.append(s)
 
-    # Add new sentences to the end; if there are none, leave the file as it is
-    old_text = ''
-    if os.path.exists(UNTRANSLATED_FILENAME):
-        with open(UNTRANSLATED_FILENAME, 'r', encoding='utf-8-sig') as f:
-            old_text = f.read().strip()
-
-    old_lines = {l.strip() for l in old_text.splitlines()}
-    new_lines = [s for s in unique if s.strip() not in old_lines]
-
-    if new_lines:
-        parts = [old_text] if old_text else []
-        with open(UNTRANSLATED_FILENAME, 'w', encoding='utf-8') as f:
-            f.write('\n\n'.join(parts + new_lines) + '\n')
+    with open(UNTRANSLATED_FILENAME, 'w', encoding='utf-8') as f:
+        f.write('\n\n'.join(unique) + ('\n' if unique else ''))
 
     print(f"Total sentences:          {len(sentences)}")
     print(f"Fully translated:         {full_count}")
     print(f"Partly translated:        {partial_count}")
     print(f"Not translated:           {none_count}")
     print(f"Lines in {PARTIAL_FILENAME}: {len(unique_partial)}")
-    print(f"New lines added to {UNTRANSLATED_FILENAME}: {len(new_lines)}")
+    print(f"Lines in {UNTRANSLATED_FILENAME}:     {len(unique)}")
 
 
 if __name__ == '__main__':
