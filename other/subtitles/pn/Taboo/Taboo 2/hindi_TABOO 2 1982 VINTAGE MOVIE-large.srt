@@ -8,7 +8,7 @@ He wants you to think about living with him.
 
 3
 00:00:13,520 --> 00:00:15,100
-ओह, Ma, I'd rather stay with you.
+ओह, Ma, मैं तो तुम्हारे साथ ही रहना पसंद करूँगा.
 
 4
 00:00:15,980 --> 00:00:20,140
@@ -16,15 +16,15 @@ He wants you to think about living with him.
 
 5
 00:00:38,470 --> 00:00:39,270
-नमस्ते, शेरी।
+नमस्ते, शेरी.
 
 6
 00:00:39,390 --> 00:00:40,510
-Hello, Mrs. Scarlett.
+नमस्ते, Mrs. Scarlett.
 
 7
 00:00:40,730 --> 00:00:45,750
-हनी, माफ़ करना कि मैं आज रात खाना नहीं बना पाई, क्योंकि तुम्हारी इस बूढ़ी माँ का एक डेट है।
+जान, माफ़ करना कि मैं आज रात खाना नहीं बना पाई, क्योंकि तुम्हारी इस बूढ़ी माँ का एक डेट है.
 
 8
 00:00:45,990 --> 00:00:46,990
@@ -32,7 +32,7 @@ Hello, Mrs. Scarlett.
 
 9
 00:00:47,190 --> 00:00:49,830
-खैर, मुझे लगता है you won't be getting home till pretty late, हाँ?
+खैर, I guess you won't be getting home till pretty late, हुंह?
 
 10
 00:00:50,030 --> 00:00:51,270
@@ -48,7 +48,7 @@ Hello, Mrs. Scarlett.
 
 13
 00:00:55,590 --> 00:00:56,590
-शुक्रिया।
+बहुत शुक्रिया।
 
 14
 00:01:04,550 --> 00:01:07,790
@@ -56,7 +56,7 @@ Hello, Mrs. Scarlett.
 
 15
 00:01:08,670 --> 00:01:10,710
-ओह, मैं झडने वाली हूँ।
+ओह, मैं झडने वाली हूँ.
 
 16
 00:01:12,150 --> 00:01:17,270
@@ -72,7 +72,7 @@ Hello, Mrs. Scarlett.
 
 19
 00:02:09,590 --> 00:02:10,949
-ओह, my.
+हे भग।
 
 20
 00:02:40,740 --> 00:02:47,140
@@ -80,7 +80,7 @@ Hello, Mrs. Scarlett.
 
 21
 00:03:08,515 --> 00:03:10,280
-Will you रुको it?
+Will you इसे बंद करो?
 
 22
 00:03:10,620 --> 00:03:12,760
@@ -92,7 +92,7 @@ Will you रुको it?
 
 24
 00:03:14,340 --> 00:03:15,780
-Because I'm your scooter.
+Because मैं your scooter.
 
 25
 00:03:16,240 --> 00:03:17,240
@@ -100,7 +100,7 @@ Because I'm your scooter.
 
 26
 00:03:26,380 --> 00:03:27,620
-तुम्हें पता है?
+क्या तुम्हें पता है?
 
 27
 00:03:27,980 --> 00:03:28,540
@@ -112,7 +112,7 @@ Because I'm your scooter.
 
 29
 00:03:30,860 --> 00:03:31,880
-तुम्हें पता है?
+क्या तुम्हें पता है?
 
 30
 00:03:32,180 --> 00:03:33,180
@@ -140,7 +140,7 @@ There's a card shop over there.
 
 36
 00:04:15,600 --> 00:04:16,339
-माफ़ करना।
+माफ़ कीजिए।
 
 37
 00:04:16,340 --> 00:04:17,420
@@ -168,15 +168,15 @@ It'll only take a second.
 
 43
 00:04:37,505 --> 00:04:38,130
-Sherry.
+शेरी।
 
 44
 00:04:38,410 --> 00:04:39,410
-Mrs. Scott.
+मिसेज स्कॉट।
 
 45
 00:04:40,280 --> 00:04:41,280
-खैर, how are you?
+खैर, कैसे हो?
 
 46
 00:04:42,125 --> 00:04:43,090
@@ -216,11 +216,11 @@ But क्या happened, Mrs. Scott?
 
 55
 00:05:01,880 --> 00:05:02,950
-I'll find a better one.
+मैं इससे बेहतर कुछ ढूँढ़ लूँगी।
 
 56
 00:05:03,490 --> 00:05:04,490
-ओह, माफ़ कीजिए।
+ओह, माफ़ कीजिए.
 
 57
 00:05:04,660 --> 00:05:06,670
@@ -268,7 +268,7 @@ All है ना.
 
 68
 00:05:50,090 --> 00:05:51,760
-यह कार्ड कितने का है, मिसेज़ स्कॉट?
+यह कार्ड कितने का है, Mrs. Scott?
 
 69
 00:05:52,860 --> 00:05:53,860
@@ -276,7 +276,7 @@ All है ना.
 
 70
 00:05:54,240 --> 00:05:55,240
-ओह, ठीक है।
+ओह, ठीक है.
 
 71
 00:06:00,410 --> 00:06:01,410
@@ -336,7 +336,7 @@ When you've been on your feet all day, they should help you relax.
 
 85
 00:07:17,190 --> 00:07:18,650
-बहुत बेहतर, शुक्रिया.
+बहुत बेहतर, बहुत शुक्रिया.
 
 86
 00:07:23,665 --> 00:07:25,550
@@ -368,7 +368,7 @@ You should share it with other people.
 
 93
 00:07:45,795 --> 00:07:48,890
-But, Gina, I... आह, बस भी करो अब.
+But, Gina, I... अह, बस भी करो अब.
 
 94
 00:07:48,891 --> 00:07:50,470
@@ -388,7 +388,7 @@ I've invited some fabulous people to our party next weekend.
 
 98
 00:08:11,440 --> 00:08:15,780
-So be बिल्कुल that you wear the sexiest thing you own.
+So be sure that you wear the sexiest thing you own.
 
 99
 00:08:21,160 --> 00:08:22,940
@@ -440,7 +440,7 @@ Something must have happened today.
 
 111
 00:09:03,570 --> 00:09:06,730
-शुक्रिया for the compliment, Barbara, but, uh, मुझे पता है you better.
+शुक्रिया for the compliment, Barbara, but, उह, मुझे पता है you better.
 
 112
 00:09:08,210 --> 00:09:09,750
@@ -476,7 +476,7 @@ Something happened.
 
 120
 00:09:35,270 --> 00:09:38,430
-I saw a friend of Paul's today.
+I saw a friend of पॉल's today.
 
 121
 00:09:41,550 --> 00:09:42,870
@@ -484,7 +484,7 @@ And he must be young.
 
 122
 00:09:43,530 --> 00:09:44,150
-ओह, हाँ।
+ओह, हाँ.
 
 123
 00:09:44,230 --> 00:09:45,230
@@ -508,7 +508,7 @@ Did you feel it?
 
 128
 00:09:51,970 --> 00:09:52,970
-हाँ, बिल्कुल not.
+बिल्कुल not.
 
 129
 00:09:54,150 --> 00:09:55,990
@@ -520,7 +520,7 @@ Throbbing.
 
 131
 00:09:57,790 --> 00:09:58,490
-ओह, हाँ।
+ओह, हाँ.
 
 132
 00:09:58,810 --> 00:09:59,810
@@ -556,11 +556,11 @@ Tell me more.
 
 140
 00:10:16,190 --> 00:10:18,130
-ओह, इसे ले लो in my hands.
+ओह, take it in my hands.
 
 141
 00:10:18,510 --> 00:10:18,610
-Mm.
+हँ।
 
 142
 00:10:19,430 --> 00:10:20,630
@@ -584,7 +584,7 @@ When he's ready to come, क्या are you gonna do with it?
 
 147
 00:10:53,759 --> 00:10:56,380
-I'm gonna make him come in my mouth.
+मैं gonna make him come in my mouth.
 
 148
 00:10:57,260 --> 00:10:58,260
@@ -672,7 +672,7 @@ We have company.
 
 169
 00:12:19,949 --> 00:12:22,060
-क्यों, Junior, I didn't expect to see you so soon.
+क्यों, Junior, I didn't expect to देखो you so soon.
 
 170
 00:12:22,559 --> 00:12:23,999
@@ -700,7 +700,7 @@ Gina, देखो at these.
 
 176
 00:12:37,460 --> 00:12:37,920
-Mm.
+हँ।
 
 177
 00:12:38,280 --> 00:12:39,420
@@ -708,7 +708,7 @@ They're nice.
 
 178
 00:12:41,000 --> 00:12:42,000
-Mm-हम्म.
+अच्छा।
 
 179
 00:12:42,220 --> 00:12:45,039
@@ -720,23 +720,23 @@ And, um... They feel शाबाश, too.
 
 181
 00:12:53,599 --> 00:12:55,980
-Mm-हम्म.
+अच्छा।
 
 182
 00:12:55,981 --> 00:12:56,981
-Mm-हम्म.
+अच्छा।
 
 183
 00:12:58,980 --> 00:13:00,020
-Mm-हम्म.
+अच्छा।
 
 184
 00:13:00,700 --> 00:13:01,780
-Mm-हम्म.
+अच्छा।
 
 185
 00:13:01,781 --> 00:13:02,120
-Mm-हम्म.
+अच्छा।
 
 186
 00:13:02,140 --> 00:13:03,140
@@ -748,7 +748,7 @@ Does it feel शाबाश?
 
 188
 00:13:04,800 --> 00:13:05,580
-Mm-हम्म.
+अच्छा।
 
 189
 00:13:05,680 --> 00:13:06,100
@@ -756,7 +756,7 @@ You remember?
 
 190
 00:13:06,380 --> 00:13:07,380
-हाँ, अच्छा है।
+हाँ, it does.
 
 191
 00:13:07,700 --> 00:13:08,700
@@ -768,15 +768,15 @@ You remember?
 
 193
 00:13:15,970 --> 00:13:16,970
-Mm-हम्म.
+अच्छा।
 
 194
 00:13:17,390 --> 00:13:18,390
-Mm-हम्म.
+अच्छा।
 
 195
 00:13:19,030 --> 00:13:20,030
-Mm-हम्म.
+अच्छा।
 
 196
 00:13:20,850 --> 00:13:21,850
@@ -792,11 +792,11 @@ That leg needs attention.
 
 199
 00:13:31,249 --> 00:13:32,249
-बस, हो गया।
+बस ऐसे ही।
 
 200
 00:13:32,999 --> 00:13:34,030
-बस, हो गया।
+बस ऐसे ही।
 
 201
 00:13:34,310 --> 00:13:35,310
@@ -804,55 +804,55 @@ That leg needs attention.
 
 202
 00:13:36,189 --> 00:13:37,189
-Mm-हम्म.
+अच्छा।
 
 203
 00:13:39,510 --> 00:13:40,510
-Mm-हम्म.
+अच्छा।
 
 204
 00:13:44,150 --> 00:13:45,350
-Mm-हम्म.
+अच्छा।
 
 205
 00:13:46,230 --> 00:13:47,230
-Mm-हम्म.
+अच्छा।
 
 206
 00:13:47,290 --> 00:13:48,290
-Mm-हम्म.
+अच्छा।
 
 207
 00:13:48,990 --> 00:13:49,990
-Mm-हम्म.
+अच्छा।
 
 208
 00:13:50,830 --> 00:13:50,870
-Mm-हम्म.
+अच्छा।
 
 209
 00:13:50,871 --> 00:13:50,930
-Mm-हम्म.
+अच्छा।
 
 210
 00:13:50,931 --> 00:13:51,030
-Mm-हम्म.
+अच्छा।
 
 211
 00:13:51,031 --> 00:13:52,111
-Does he remind you of Paul?
+Does he remind you of पॉल?
 
 212
 00:13:52,390 --> 00:13:53,390
-Please, Gina.
+कृपया, Gina.
 
 213
 00:13:55,289 --> 00:13:57,130
-Is his cock like Paul's?
+Is his लंड like पॉल's?
 
 214
 00:13:57,210 --> 00:13:58,970
-Gina, please don't tell him.
+Gina, कृपया don't tell him.
 
 215
 00:14:00,590 --> 00:14:01,590
@@ -860,15 +860,15 @@ Gina, please don't tell him.
 
 216
 00:14:01,689 --> 00:14:03,370
-I won't tell him to धत्त Paul.
+I won't tell him to धत्त पॉल.
 
 217
 00:14:03,371 --> 00:14:03,450
-हाँ?
+हुंह?
 
 218
 00:14:04,090 --> 00:14:05,330
-धत्त Paul.
+धत्त पॉल.
 
 219
 00:14:06,464 --> 00:14:07,470
@@ -896,7 +896,7 @@ Happy birthday.
 
 225
 00:14:24,310 --> 00:14:25,050
-चलो भी, Mom.
+चलो भी, माँ.
 
 226
 00:14:25,270 --> 00:14:26,270
@@ -948,11 +948,11 @@ Here's your present.
 
 238
 00:15:00,320 --> 00:15:01,610
-ओह, शुक्रिया, sweetheart.
+ओह, बहुत शुक्रिया, sweetheart.
 
 239
 00:15:03,219 --> 00:15:04,270
-खैर, let's see here.
+खैर, let's देखो here.
 
 240
 00:15:06,030 --> 00:15:07,050
@@ -980,7 +980,7 @@ Speaking of Junior, where the hell is he?
 
 246
 00:15:27,990 --> 00:15:29,290
-ओह, I'm बिल्कुल he'll be here soon.
+ओह, मैं sure he'll be here soon.
 
 247
 00:15:33,104 --> 00:15:35,325
@@ -1016,11 +1016,11 @@ He's just a baby.
 
 255
 00:15:51,565 --> 00:15:53,480
-Tastes just like Paul, doesn't it?
+Tastes just like पॉल, doesn't it?
 
 256
 00:15:56,360 --> 00:15:58,360
-It's just like Paul's cock, isn't it?
+It's just like पॉल's लंड, isn't it?
 
 257
 00:16:02,305 --> 00:16:03,360
@@ -1028,7 +1028,7 @@ Tell me, Barbara.
 
 258
 00:16:03,875 --> 00:16:05,760
-Tell me it's just like Paul's.
+Tell me it's just like पॉल's.
 
 259
 00:16:06,140 --> 00:16:08,360
@@ -1036,15 +1036,15 @@ Tell me it's just like Paul's.
 
 260
 00:16:08,361 --> 00:16:11,000
-ओह, हाँ, it's just like Paul's cock.
+ओह, हाँ, it's just like पॉल's लंड.
 
 261
 00:16:18,820 --> 00:16:19,820
-ओह, हाँ।
+ओह, हाँ.
 
 262
 00:16:20,300 --> 00:16:21,620
-ओह, हाँ।
+ओह, हाँ.
 
 263
 00:16:21,621 --> 00:16:22,680
@@ -1064,11 +1064,11 @@ Junior?
 
 267
 00:19:07,230 --> 00:19:08,230
-माफ़ करना, Mom.
+Sorry, माँ.
 
 268
 00:19:09,039 --> 00:19:10,370
-मुझे लगता है I missed the festivities.
+I guess I missed the festivities.
 
 269
 00:19:11,209 --> 00:19:12,350
@@ -1112,11 +1112,11 @@ I'll talk to him.
 
 279
 00:19:34,670 --> 00:19:35,670
-शुक्रिया, Mom.
+शुक्रिया, माँ.
 
 280
 00:19:43,350 --> 00:19:44,350
-शाबाश night, Mom.
+शुभ रात्रि, माँ.
 
 281
 00:20:10,029 --> 00:20:11,350
@@ -1128,7 +1128,7 @@ Don't you ever knock?
 
 283
 00:20:20,100 --> 00:20:21,100
-तुम्हें पता है?
+क्या तुम्हें पता है?
 
 284
 00:20:21,559 --> 00:20:23,300
@@ -1136,7 +1136,7 @@ You're an over-sexed weirdo.
 
 285
 00:20:23,669 --> 00:20:26,549
-हाँ, if I'm over-sexed, मैं सोचता हूँ क्या you'd call your ex-boyfriend Paul.
+हाँ, if मैं over-sexed, मैं सोचता हूँ क्या you'd call your ex-boyfriend पॉल.
 
 286
 00:20:27,664 --> 00:20:28,744
@@ -1148,11 +1148,11 @@ I'll tell you if you let me kiss your cat.
 
 288
 00:20:33,679 --> 00:20:37,200
-You want to know क्या Paul used to do when he went home, after he left you?
+You want to know क्या पॉल used to do when he went home, after he left you?
 
 289
 00:20:43,609 --> 00:20:45,089
-ठीक है, मुझे लगता है you don't want to know.
+ठीक है, I guess तुम नहीं want to know.
 
 290
 00:20:47,929 --> 00:20:49,910
@@ -1164,11 +1164,11 @@ But just the nipple.
 
 292
 00:20:54,449 --> 00:20:55,569
-That's सबसे अच्छा part, dummy.
+यही सबसे अच्छी बात है, dummy.
 
 293
 00:21:02,849 --> 00:21:04,689
-खैर, aren't you going to tell me क्या's wrong?
+खैर, aren't you going to tell me क्या हुआ?
 
 294
 00:21:07,269 --> 00:21:08,269
@@ -1184,7 +1184,7 @@ Don't you feel खैर?
 
 297
 00:21:14,229 --> 00:21:16,620
-Don't tell me you're still thinking about Paul.
+Don't tell me you're still thinking about पॉल.
 
 298
 00:21:20,099 --> 00:21:21,940
@@ -1216,7 +1216,7 @@ You will?
 
 305
 00:21:37,820 --> 00:21:38,820
-बिल्कुल।
+Sure.
 
 306
 00:21:39,149 --> 00:21:41,040
@@ -1224,23 +1224,23 @@ You will?
 
 307
 00:21:41,200 --> 00:21:42,360
-I'm going to check the paper.
+मैं going to check the paper.
 
 308
 00:22:11,719 --> 00:22:12,360
-Can I help you, Mom?
+Can I help you, माँ?
 
 309
 00:22:12,720 --> 00:22:13,720
-बिल्कुल।
+Sure.
 
 310
 00:22:13,800 --> 00:22:14,800
-You बिल्कुल are pretty.
+You sure are pretty.
 
 311
 00:22:16,000 --> 00:22:32,370
-I think I'm going to ask Dad to buy me a Ferrari.
+I think मैं going to ask Dad to buy me a Ferrari.
 
 312
 00:22:33,419 --> 00:22:34,419
@@ -1272,7 +1272,7 @@ I got a hard on.
 
 319
 00:22:57,869 --> 00:23:00,420
-खैर, go इसे ले लो in the house and jack it off.
+खैर, go take it in the house and jack it off.
 
 320
 00:23:01,819 --> 00:23:02,819
@@ -1280,7 +1280,7 @@ I got a better idea.
 
 321
 00:23:23,260 --> 00:23:26,240
-ओह, how मैं प्यार करता हूँ your big cock.
+ओह, how मैं प्यार करता हूँ your big लंड.
 
 322
 00:23:26,960 --> 00:23:29,400
@@ -1336,7 +1336,7 @@ If you had a brother, you'd धत्त him, wouldn't you?
 
 335
 00:26:24,489 --> 00:26:27,329
-I've been trying to make it with Sherry, but she's all hung up about it.
+I've been trying to make it with शेरी, but she's all hung up about it.
 
 336
 00:26:27,685 --> 00:26:28,685
@@ -1364,7 +1364,7 @@ He has it all, हाँ he does.
 
 342
 00:27:01,310 --> 00:27:05,370
-He knows how to please in every detail.
+He knows how to कृपया in every detail.
 
 343
 00:27:09,570 --> 00:27:14,730
@@ -1380,7 +1380,7 @@ He does it with me.
 
 346
 00:27:18,710 --> 00:27:20,670
-ओह, हाँ he does.
+ओह हाँ he does.
 
 347
 00:27:21,650 --> 00:27:26,450
@@ -1388,11 +1388,11 @@ He does it with me.
 
 348
 00:27:29,030 --> 00:27:33,170
-खैर शायद you did, but you don't.
+खैर शायद you did, but तुम नहीं.
 
 349
 00:27:36,390 --> 00:27:42,130
-He'll only reveal क्या he wants you to see.
+He'll only reveal क्या he wants you to देखो.
 
 350
 00:27:42,170 --> 00:27:44,170
@@ -1432,7 +1432,7 @@ I need to feel you inside of me.
 
 359
 00:28:38,649 --> 00:28:39,710
-See how wet हाँ, मैं देख रही हूँ?
+देखो how wet मैं देख रही हूँ?
 
 360
 00:28:41,389 --> 00:28:42,990
@@ -1456,11 +1456,11 @@ Don't come yet.
 
 365
 00:30:22,160 --> 00:30:23,160
-Please, I'm not ready.
+कृपया, मैं not ready.
 
 366
 00:30:25,800 --> 00:30:26,800
-Please.
+कृपया।
 
 367
 00:31:01,240 --> 00:31:02,240
@@ -1476,7 +1476,7 @@ I felt like playing doctor.
 
 370
 00:31:33,544 --> 00:31:35,390
-I said get out of here.
+मैंने कहा get out of here.
 
 371
 00:31:38,300 --> 00:31:40,050
@@ -1496,7 +1496,7 @@ Dad.
 
 375
 00:31:44,034 --> 00:31:45,510
-क्या's the matter with you?
+क्या बात है with you?
 
 376
 00:31:46,079 --> 00:31:47,079
@@ -1552,11 +1552,11 @@ Nobody's prettier than my baby.
 
 389
 00:33:22,159 --> 00:33:24,310
-Did mom talk to you about getting me a car?
+Did माँ talk to you about getting me a car?
 
 390
 00:33:26,089 --> 00:33:27,470
-Mom talked to me about the car.
+माँ talked to me about the car.
 
 391
 00:33:27,854 --> 00:33:29,150
@@ -1580,7 +1580,7 @@ Who, by the way, are much too old for you.
 
 396
 00:33:43,059 --> 00:33:44,990
-I'm attracted to older guys.
+मैं attracted to older guys.
 
 397
 00:33:48,309 --> 00:33:49,690
@@ -1596,7 +1596,7 @@ Remember how I used to push you on the swings?
 
 400
 00:33:58,170 --> 00:33:59,170
-ओह, बिल्कुल.
+ओह, sure.
 
 401
 00:33:59,230 --> 00:34:00,230
@@ -1620,11 +1620,11 @@ You were so sweet then.
 
 406
 00:34:09,170 --> 00:34:10,750
-I'm still very sweet.
+मैं still very sweet.
 
 407
 00:34:12,270 --> 00:34:13,790
-And I'm a lot older.
+And मैं a lot older.
 
 408
 00:34:14,450 --> 00:34:16,510
@@ -1632,7 +1632,7 @@ Old enough to have my very own car.
 
 409
 00:34:18,110 --> 00:34:20,929
-Please, Daddy, can't we at least देखो?
+कृपया, Daddy, can't we at least देखो?
 
 410
 00:34:22,964 --> 00:34:24,830
@@ -1712,7 +1712,7 @@ And he has such a big cough.
 
 429
 00:35:39,310 --> 00:35:41,510
-Um, let's go in the house, ठीक है?
+Um, चलो घर के अंदर चलते हैं, ठीक है?
 
 430
 00:35:59,144 --> 00:36:02,450
@@ -1732,7 +1732,7 @@ Um, let's go in the house, ठीक है?
 
 434
 00:36:37,401 --> 00:36:38,401
-Uh, ओह, ओह, ओह.
+उह, ओह, ओह, ओह.
 
 435
 00:36:41,200 --> 00:36:44,720
@@ -1748,7 +1748,7 @@ Uh, ओह, ओह, ओह.
 
 438
 00:36:48,580 --> 00:36:52,360
-ओह, हाँ, हाँ.
+ओह हाँ, हाँ.
 
 439
 00:36:53,919 --> 00:36:54,919
@@ -1788,7 +1788,7 @@ Deeper.
 
 448
 00:38:14,620 --> 00:38:19,460
-Move that big, juicy cock inside me.
+Move that big, juicy लंड inside me.
 
 449
 00:38:19,914 --> 00:38:21,300
@@ -1844,7 +1844,7 @@ You're not mad at me, are you?
 
 462
 00:40:04,320 --> 00:40:05,740
-I'm mad at myself.
+मैं mad at myself.
 
 463
 00:40:07,720 --> 00:40:08,880
@@ -1852,7 +1852,7 @@ But you liked it, didn't you?
 
 464
 00:40:11,130 --> 00:40:12,960
-That's क्यों I'm mad at myself.
+That's क्यों मैं mad at myself.
 
 465
 00:40:31,070 --> 00:40:32,170
@@ -1896,15 +1896,15 @@ Dad will hear us.
 
 475
 00:41:06,770 --> 00:41:07,770
-Sherry, come up here.
+शेरी, come up here.
 
 476
 00:41:13,260 --> 00:41:14,860
-Do तुम्हें पता है time it is, young lady?
+Do क्या तुम्हें पता है time it is, young lady?
 
 477
 00:41:15,270 --> 00:41:17,040
-ओह, I'm माफ़ करना it's so late, Dad.
+ओह, माफ़ कीजिए it's so late, Dad.
 
 478
 00:41:17,590 --> 00:41:18,860
@@ -1932,7 +1932,7 @@ Were you with him?
 
 484
 00:41:30,781 --> 00:41:31,781
-Mm-हम्म.
+अच्छा।
 
 485
 00:41:38,320 --> 00:41:39,320
@@ -1960,11 +1960,11 @@ Don't be so crude, Joyce.
 
 491
 00:42:05,070 --> 00:42:06,070
-I'm tired.
+मैं tired.
 
 492
 00:42:06,940 --> 00:42:08,330
-But I'm so hot.
+But मैं so hot.
 
 493
 00:42:09,260 --> 00:42:10,260
@@ -2004,11 +2004,11 @@ Be a अच्छी लड़की.
 
 502
 00:43:24,220 --> 00:43:25,860
-I'm gonna उठो the whole neighborhood.
+मैं gonna उठो the whole neighborhood.
 
 503
 00:43:29,390 --> 00:43:30,390
-क्या's wrong with you?
+क्या हुआ with you?
 
 504
 00:43:30,720 --> 00:43:32,040
@@ -2072,19 +2072,19 @@ If we ever got caught.
 
 519
 00:44:22,630 --> 00:44:24,980
-You know, you're really evil.
+You know, you're सच में evil.
 
 520
 00:44:25,720 --> 00:44:26,840
-You really are.
+You सच में are.
 
 521
 00:44:29,530 --> 00:44:31,380
-मुझे लगता है I'm evil too.
+I guess मैं evil too.
 
 522
 00:44:31,381 --> 00:44:31,460
-मुझे लगता है।
+I guess.
 
 523
 00:44:31,461 --> 00:44:32,461
@@ -2096,7 +2096,7 @@ You know?
 
 525
 00:44:54,200 --> 00:44:56,440
-You know, you're really evil.
+You know, you're सच में evil.
 
 526
 00:44:56,441 --> 00:45:01,760
@@ -2124,7 +2124,7 @@ If this is wrong, क्यों does it feel बहुत अच्छा?
 
 532
 00:45:27,180 --> 00:45:32,220
-I'd try to रुको it if I thought I could.
+I'd try to इसे बंद करो if I thought I could.
 
 533
 00:45:33,980 --> 00:45:38,520
@@ -2148,7 +2148,7 @@ I wouldn't if I could.
 
 538
 00:46:08,901 --> 00:46:15,280
-If anyone found out, I'm बिल्कुल that I would die.
+If anyone found out, मैं sure that I would die.
 
 539
 00:46:15,700 --> 00:46:19,920
@@ -2164,7 +2164,7 @@ To whip or bend fruit and know that it's taboo.
 
 542
 00:46:33,341 --> 00:46:39,480
-I couldn't let you go until I made you see.
+I couldn't let you go until I made you देखो.
 
 543
 00:46:40,320 --> 00:46:45,320
@@ -2184,7 +2184,7 @@ How many guys can say that?
 
 547
 00:47:07,900 --> 00:47:10,360
-I want to see your cum.
+I want to देखो your cum.
 
 548
 00:47:12,920 --> 00:47:13,960
@@ -2192,7 +2192,7 @@ Taste it.
 
 549
 00:47:13,961 --> 00:47:14,360
-I want to see your cum.
+I want to देखो your cum.
 
 550
 00:47:14,361 --> 00:47:15,361
@@ -2200,11 +2200,11 @@ I want to see your cum.
 
 551
 00:48:13,680 --> 00:48:14,940
-Hello?
+नमस्ते?
 
 552
 00:48:15,980 --> 00:48:17,360
-Uh, Junior?
+उह, Junior?
 
 553
 00:48:18,340 --> 00:48:19,340
@@ -2212,11 +2212,11 @@ This is Gina.
 
 554
 00:48:20,200 --> 00:48:21,200
-Mm-हम्म.
+अच्छा।
 
 555
 00:48:22,779 --> 00:48:23,779
-शाबाश night.
+शुभ रात्रि।
 
 556
 00:48:24,270 --> 00:48:25,270
@@ -2224,7 +2224,7 @@ Are you free?
 
 557
 00:48:26,850 --> 00:48:27,850
-हाँ, बिल्कुल, Adam.
+हाँ, sure, Adam.
 
 558
 00:48:28,330 --> 00:48:29,450
@@ -2232,7 +2232,7 @@ Could you bring your sister?
 
 559
 00:48:29,920 --> 00:48:30,920
-बिल्कुल।
+Sure.
 
 560
 00:48:31,080 --> 00:48:35,760
@@ -2248,7 +2248,7 @@ Would it bother you if you got it on in front of your sister?
 
 563
 00:48:40,800 --> 00:48:41,800
-See you then.
+देखो you then.
 
 564
 00:48:42,420 --> 00:48:43,420
@@ -2280,7 +2280,7 @@ She's going to tell Dad.
 
 571
 00:51:03,320 --> 00:51:04,320
-रुको it!
+इसे बंद करो!
 
 572
 00:51:04,875 --> 00:51:05,875
@@ -2300,15 +2300,15 @@ I'll think of something.
 
 576
 00:51:32,280 --> 00:51:35,560
-I don't know क्या you're going to do, but I'm not going to stick around here.
+मुझे नहीं पता क्या you're going to do, but मैं not going to stick around here.
 
 577
 00:51:35,869 --> 00:51:36,869
-I'm with you.
+मैं with you.
 
 578
 00:51:40,940 --> 00:51:46,000
-मुझे पता है he's not in yet, operator, but please have him call home as soon as possible.
+मुझे पता है he's not in yet, operator, but कृपया have him call home as soon as possible.
 
 579
 00:51:46,200 --> 00:51:47,200
@@ -2320,7 +2320,7 @@ You guys don't seem to realize how serious this is.
 
 581
 00:52:35,560 --> 00:52:37,780
-When Mom tells Dad, that's it.
+When माँ tells Dad, बस ऐसे ही.
 
 582
 00:52:37,980 --> 00:52:38,980
@@ -2356,7 +2356,7 @@ It's all your fault.
 
 590
 00:53:04,280 --> 00:53:07,570
-And I'm not leaving Mary Lou's until you get me out of this.
+And मैं not leaving Mary Lou's until you get me out of this.
 
 591
 00:53:13,480 --> 00:53:14,480
@@ -2368,11 +2368,11 @@ I have to admit you were है ना.
 
 593
 00:53:21,480 --> 00:53:26,511
-You better sit down, because क्या I'm about to tell you is going to give you a stroke.
+You better sit down, because क्या मैं about to tell you is going to give you a stroke.
 
 594
 00:53:31,020 --> 00:53:36,110
-Greg, when I came home from the airport, I went to Sherry's room.
+Greg, when I came home from the airport, I went to शेरी's room.
 
 595
 00:53:37,194 --> 00:53:38,910
@@ -2420,7 +2420,7 @@ Things you wouldn't believe.
 
 606
 00:54:22,890 --> 00:54:25,170
-Greg, I'm बिल्कुल this must have happened in other families.
+Greg, मैं sure this must have happened in other families.
 
 607
 00:54:25,780 --> 00:54:26,830
@@ -2460,7 +2460,7 @@ They can't help क्या they do.
 
 616
 00:55:11,110 --> 00:55:12,110
-Hey, Greg.
+हे, Greg.
 
 617
 00:55:12,480 --> 00:55:13,700
@@ -2472,7 +2472,7 @@ It was probably their first time.
 
 619
 00:55:17,620 --> 00:55:19,560
-I'm बिल्कुल they won't do it again.
+मैं sure they won't do it again.
 
 620
 00:55:47,510 --> 00:55:50,290
@@ -2480,7 +2480,7 @@ But it didn't seem like their first time.
 
 621
 00:55:55,040 --> 00:55:56,630
-I'm not defending them, Greg.
+मैं not defending them, Greg.
 
 622
 00:55:57,450 --> 00:55:58,450
@@ -2488,7 +2488,7 @@ But...
 
 623
 00:56:01,430 --> 00:56:03,950
-I can see how Sherry might have enticed her.
+I can देखो how शेरी might have enticed her.
 
 624
 00:56:04,690 --> 00:56:06,390
@@ -2504,11 +2504,11 @@ Half naked.
 
 627
 00:56:11,510 --> 00:56:13,310
-I'm not blaming her.
+मैं not blaming her.
 
 628
 00:56:15,615 --> 00:56:22,770
-All I'm saying is that how could anybody resist his body?
+All मैं saying is that how could anybody resist his body?
 
 629
 00:56:23,780 --> 00:56:25,250
@@ -2524,7 +2524,7 @@ I've seen how the girls देखो at him.
 
 632
 00:56:42,370 --> 00:56:46,220
-You know, your son has a pretty big cock.
+You know, your son has a pretty big लंड.
 
 633
 00:56:46,440 --> 00:56:47,440
@@ -2540,7 +2540,7 @@ And that's putting it mildly.
 
 636
 00:56:51,840 --> 00:56:53,480
-It's a खूबसूरत big cock.
+It's a खूबसूरत big लंड.
 
 637
 00:56:58,760 --> 00:56:59,890
@@ -2548,7 +2548,7 @@ Our son...
 
 638
 00:57:00,250 --> 00:57:02,531
-really knows... how to धत्त.
+सच में knows... how to धत्त.
 
 639
 00:57:47,280 --> 00:57:48,280
@@ -2572,15 +2572,15 @@ Before you started going on chasing airplanes.
 
 644
 00:58:06,080 --> 00:58:07,080
-Mom?
+माँ?
 
 645
 00:58:13,970 --> 00:58:16,330
-Before you do anything, will you at least listen to my side?
+Before you do anything, will you at least सुनो to my side?
 
 646
 00:58:19,210 --> 00:58:20,630
-It's not Sherry's fault, it's mine.
+It's not शेरी's fault, it's mine.
 
 647
 00:58:22,090 --> 00:58:23,730
@@ -2600,7 +2600,7 @@ But this is different.
 
 651
 00:58:36,190 --> 00:58:37,910
-I don't see क्यों you have to tell him at all.
+I don't देखो क्यों you have to tell him at all.
 
 652
 00:58:39,610 --> 00:58:41,670
@@ -2620,7 +2620,7 @@ You know, you and I are a lot alike.
 
 656
 00:58:51,660 --> 00:58:54,530
-बिल्कुल, you remember क्या it was like when you were young.
+Sure, you remember क्या it was like when you were young.
 
 657
 00:58:57,230 --> 00:58:58,230
@@ -2628,7 +2628,7 @@ Young?
 
 658
 00:58:59,475 --> 00:59:03,230
-तुम्हें पता है मुझे याद है about... क्या I really liked when I was young?
+क्या तुम्हें पता है मुझे याद है about... क्या I सच में liked when I was young?
 
 659
 00:59:04,010 --> 00:59:05,010
@@ -2640,7 +2640,7 @@ I don't dance much anymore.
 
 661
 00:59:14,820 --> 00:59:15,900
-I'll dance with you, Mom.
+I'll dance with you, माँ.
 
 662
 00:59:41,370 --> 00:59:42,370
@@ -2648,7 +2648,7 @@ Junior...
 
 663
 00:59:42,920 --> 00:59:44,570
-I really like the way you dance.
+I सच में like the way you dance.
 
 664
 01:00:50,770 --> 01:00:51,770
@@ -2660,7 +2660,7 @@ I really like the way you dance.
 
 666
 01:00:53,570 --> 01:00:54,570
-Please.
+कृपया।
 
 667
 01:02:04,320 --> 01:02:05,320
@@ -2672,11 +2672,11 @@ Please.
 
 669
 01:02:31,300 --> 01:02:34,100
-ओह, mom...
+ओह, माँ...
 
 670
 01:03:09,170 --> 01:03:10,170
-चलो भी, Mom.
+चलो भी, माँ.
 
 671
 01:03:27,960 --> 01:03:30,400
@@ -2684,7 +2684,7 @@ Do you think तुम कर सकती हो with me, my baby?
 
 672
 01:03:31,360 --> 01:03:32,900
-If you help me, I can, Mom.
+If you help me, I can, माँ.
 
 673
 01:03:42,880 --> 01:03:44,080
@@ -2764,7 +2764,7 @@ Joyce?
 
 692
 01:07:37,060 --> 01:07:38,060
-Uh-हाँ.
+उह-हुंह.
 
 693
 01:07:38,440 --> 01:07:39,440
@@ -2772,7 +2772,7 @@ It's Greg.
 
 694
 01:07:40,240 --> 01:07:41,240
-Uh-हाँ.
+उह-हुंह.
 
 695
 01:07:41,280 --> 01:07:42,280
@@ -2780,11 +2780,11 @@ Uh-हाँ.
 
 696
 01:07:42,620 --> 01:07:43,080
-Uh-हाँ.
+उह-हुंह.
 
 697
 01:07:43,240 --> 01:07:49,920
-खैर, I'm माफ़ करना, क्या were those frantic calls about?
+खैर, माफ़ कीजिए, क्या were those frantic calls about?
 
 698
 01:07:51,760 --> 01:07:53,220
@@ -2800,23 +2800,23 @@ I fucked our son.
 
 701
 01:08:42,979 --> 01:08:44,020
-आह।
+अह।
 
 702
 01:08:44,740 --> 01:08:45,779
-आह।
+अह।
 
 703
 01:08:47,220 --> 01:08:48,260
-आह।
+अह।
 
 704
 01:08:48,439 --> 01:08:49,439
-आह।
+अह।
 
 705
 01:08:49,580 --> 01:08:50,580
-आह।
+अह।
 
 706
 01:08:51,700 --> 01:08:52,700
@@ -2880,7 +2880,7 @@ Not to worry.
 
 721
 01:10:40,100 --> 01:10:41,820
-I'm never wrong about these things.
+मैं never wrong about these things.
 
 722
 01:11:23,210 --> 01:11:25,830
@@ -2888,7 +2888,7 @@ Now, just around the head.
 
 723
 01:11:26,050 --> 01:11:26,590
-बस, हो गया।
+बस ऐसे ही।
 
 724
 01:11:26,810 --> 01:11:27,250
@@ -2904,7 +2904,7 @@ That's बहुत बेहतर.
 
 727
 01:11:29,430 --> 01:11:31,310
-That looks really खूबसूरत.
+That looks सच में खूबसूरत.
 
 728
 01:11:31,450 --> 01:11:32,450
@@ -2912,7 +2912,7 @@ Hold it up there.
 
 729
 01:11:33,230 --> 01:11:35,030
-ओह, that's fine.
+ओह, कोई बात नहीं.
 
 730
 01:11:35,290 --> 01:11:36,290
@@ -2920,11 +2920,11 @@ Isn't that nice?
 
 731
 01:11:36,430 --> 01:11:37,770
-ओहो, हाँ.
+ओह, हाँ.
 
 732
 01:11:38,310 --> 01:11:39,310
-Uh-हाँ.
+उह-हुंह.
 
 733
 01:11:57,290 --> 01:11:58,290
@@ -2936,7 +2936,7 @@ This is Mary Lou.
 
 735
 01:12:00,430 --> 01:12:02,890
-And Gina said it was all है ना if I brought Sherry along.
+And Gina said it was all है ना if I brought शेरी along.
 
 736
 01:12:03,150 --> 01:12:04,610
@@ -2944,7 +2944,7 @@ And Gina said it was all है ना if I brought Sherry along.
 
 737
 01:12:05,530 --> 01:12:07,530
-मुझे आशा है it's ठीक है, Mrs. Scott.
+मुझे आशा है ठीक है, Mrs. Scott.
 
 738
 01:12:09,410 --> 01:12:09,890
@@ -2976,7 +2976,7 @@ Can I leave you two alone?
 
 745
 01:12:28,620 --> 01:12:30,500
-I wasn't बिल्कुल that you'd want to come.
+I wasn't sure that you'd want to come.
 
 746
 01:12:30,940 --> 01:12:33,240
@@ -3000,7 +3000,7 @@ That's lovely.
 
 751
 01:12:52,570 --> 01:12:54,350
-है ना, I'm fine.
+है ना, मैं fine.
 
 752
 01:12:55,710 --> 01:12:57,670
@@ -3024,7 +3024,7 @@ Here we go.
 
 757
 01:13:02,510 --> 01:13:03,510
-है ना here.
+यहीं।
 
 758
 01:13:03,810 --> 01:13:04,810
@@ -3040,7 +3040,7 @@ This is Shana.
 
 761
 01:13:06,830 --> 01:13:08,270
-Let's see, who else do we have?
+Let's देखो, who else do we have?
 
 762
 01:13:09,070 --> 01:13:10,450
@@ -3052,7 +3052,7 @@ Let's see, who else do we have?
 
 764
 01:13:13,950 --> 01:13:15,450
-ओह, हाँ।
+ओह, हाँ.
 
 765
 01:13:15,750 --> 01:13:16,750
@@ -3060,7 +3060,7 @@ Let's see, who else do we have?
 
 766
 01:13:17,330 --> 01:13:18,830
-है ना over here.
+यहीं पर।
 
 767
 01:13:20,650 --> 01:13:21,630
@@ -3080,11 +3080,11 @@ Can you put your head back over that way?
 
 771
 01:13:27,290 --> 01:13:28,570
-है ना over here.
+यहीं पर।
 
 772
 01:13:29,210 --> 01:13:33,750
-ओह, my goodness.
+हे भग goodness.
 
 773
 01:13:34,090 --> 01:13:35,110
@@ -3096,7 +3096,7 @@ That's great.
 
 775
 01:13:39,010 --> 01:13:41,090
-ओहो, it's getting so hot.
+ओह, it's getting so hot.
 
 776
 01:13:46,750 --> 01:13:48,790
@@ -3104,7 +3104,7 @@ Feels बहुत अच्छा.
 
 777
 01:13:48,791 --> 01:14:18,710
-ओहो, it's getting so hot.
+ओह, it's getting so hot.
 
 778
 01:14:18,711 --> 01:14:21,150
@@ -3144,11 +3144,11 @@ I've had my eye on you all evening.
 
 787
 01:15:28,670 --> 01:15:31,030
-Uh, क्या कहा, darling, could I borrow in for just a minute?
+उह, क्या कहा, darling, could I borrow in for just a minute?
 
 788
 01:15:31,290 --> 01:15:32,710
-ओह, हाँ।
+ओह, हाँ.
 
 789
 01:15:33,030 --> 01:15:35,610
@@ -3164,11 +3164,11 @@ That's great.
 
 792
 01:15:39,390 --> 01:15:39,990
-Mm-हम्म.
+अच्छा।
 
 793
 01:15:40,410 --> 01:15:41,410
-Mm-हम्म.
+अच्छा।
 
 794
 01:15:41,850 --> 01:15:42,850
@@ -3180,31 +3180,31 @@ Are you gonna be ready?
 
 796
 01:15:44,690 --> 01:15:44,990
-Mm-हम्म.
+अच्छा।
 
 797
 01:15:45,510 --> 01:15:46,570
-That's शाबाश to क्या सच में.
+अच्छा है to क्या सच में.
 
 798
 01:15:47,050 --> 01:15:48,050
-Mm-हम्म.
+अच्छा।
 
 799
 01:15:48,410 --> 01:15:49,410
-ओह, हाँ।
+ओह हाँ।
 
 800
 01:15:49,450 --> 01:15:50,450
-Mm-हम्म.
+अच्छा।
 
 801
 01:15:51,890 --> 01:15:52,890
-Mm-हम्म.
+अच्छा।
 
 802
 01:15:53,890 --> 01:15:53,970
-Mm-हम्म.
+अच्छा।
 
 803
 01:15:53,971 --> 01:15:54,971
@@ -3224,7 +3224,7 @@ It's too शाबाश.
 
 807
 01:15:58,150 --> 01:15:58,370
-Uh-हाँ.
+उह-हुंह.
 
 808
 01:15:58,750 --> 01:15:59,190
@@ -3232,7 +3232,7 @@ It's too शाबाश.
 
 809
 01:15:59,690 --> 01:16:00,690
-Mm-हम्म.
+अच्छा।
 
 810
 01:16:03,450 --> 01:16:04,470
@@ -3240,7 +3240,7 @@ All है ना.
 
 811
 01:16:05,090 --> 01:16:05,310
-ओहो।
+ओह।
 
 812
 01:16:05,610 --> 01:16:07,170
@@ -3248,11 +3248,11 @@ Suck and suck.
 
 813
 01:16:07,171 --> 01:16:08,171
-ओह, हाँ।
+ओह हाँ।
 
 814
 01:16:10,510 --> 01:16:13,130
-ओह, हाँ, हाँ.
+ओह हाँ, हाँ.
 
 815
 01:16:38,230 --> 01:16:43,050
@@ -3308,7 +3308,7 @@ VanJE VB-I wanna beat, I wanna beat going and coming with you.
 
 828
 01:19:08,620 --> 01:19:16,620
-ओहो, baby, I feel myself, I feel myself coming, I'm coming with you.
+ओह, baby, I feel myself, I feel myself coming, मैं coming with you.
 
 829
 01:20:34,830 --> 01:20:36,230
@@ -3348,7 +3348,7 @@ When I get home at 3 o'clock in the morning, after spending five hours on a plan
 
 838
 01:21:45,490 --> 01:21:48,590
-I'm the only one working in this family and I can't even get a cup of coffee.
+मैं the only one working in this family and I can't even get a cup of coffee.
 
 839
 01:21:49,710 --> 01:21:50,230
@@ -3356,7 +3356,7 @@ Wrong.
 
 840
 01:21:50,630 --> 01:21:52,130
-And I'm making you breakfast, too.
+And मैं making you breakfast, too.
 
 841
 01:21:52,390 --> 01:21:52,670
@@ -3364,7 +3364,7 @@ And I'm making you breakfast, too.
 
 842
 01:21:53,390 --> 01:21:54,550
-खैर, that's terrific, honey.
+खैर, that's terrific, जान.
 
 843
 01:21:57,850 --> 01:21:59,410
@@ -3376,15 +3376,15 @@ Search me.
 
 845
 01:22:29,150 --> 01:22:30,150
-Hello.
+नमस्ते।
 
 846
 01:22:31,250 --> 01:22:32,250
-नमस्ते, शेरी।
+नमस्ते, शेरी.
 
 847
 01:22:32,600 --> 01:22:33,960
-May I please speak to your father?
+May I कृपया speak to your father?
 
 848
 01:22:34,800 --> 01:22:35,930
@@ -3400,7 +3400,7 @@ Is this Miss Goodhue?
 
 851
 01:22:43,791 --> 01:22:44,490
-शुक्रिया।
+बहुत शुक्रिया।
 
 852
 01:22:44,590 --> 01:22:45,590
@@ -3408,7 +3408,7 @@ Goodbye.
 
 853
 01:23:14,160 --> 01:23:15,160
-शुक्रिया, baby.
+बहुत शुक्रिया, baby.
 
 854
 01:23:16,760 --> 01:23:17,860
@@ -3428,7 +3428,7 @@ Are they ठीक है?
 
 858
 01:23:38,750 --> 01:23:40,330
-खैर, I'm not too big on eggshells.
+खैर, मैं not too big on eggshells.
 
 859
 01:23:40,930 --> 01:23:42,470
@@ -3492,15 +3492,15 @@ And मैं सराहना करता हूँ that.
 
 874
 01:24:16,930 --> 01:24:18,090
-And मुझे लगता है...
+And I guess...
 
 875
 01:24:18,590 --> 01:24:21,390
-खैर, मुझे लगता है that I just want you to be that way for a long time.
+खैर, I guess that I just want you to be that way for a long time.
 
 876
 01:24:23,770 --> 01:24:25,250
-क्या I'm trying to say is...
+क्या मैं trying to say is...
 
 877
 01:24:26,650 --> 01:24:28,390
@@ -3540,7 +3540,7 @@ Were you that way, Daddy?
 
 886
 01:24:44,140 --> 01:24:46,950
-Did you ever do it with Mom before you were married?
+Did you ever do it with माँ before you were married?
 
 887
 01:24:48,430 --> 01:24:50,030
@@ -3548,7 +3548,7 @@ Did you ever do it with Miss Goodhue?
 
 888
 01:24:51,325 --> 01:24:52,570
-Sherry, that's vulgar.
+शेरी, that's vulgar.
 
 889
 01:24:54,540 --> 01:24:55,830
@@ -3560,11 +3560,11 @@ You're getting heavy.
 
 891
 01:24:57,200 --> 01:24:59,310
-नहीं, I'm not going to get off your lap.
+नहीं, मैं not going to get off your lap.
 
 892
 01:24:59,770 --> 01:25:00,210
-Sherry.
+शेरी।
 
 893
 01:25:00,560 --> 01:25:01,650
@@ -3580,7 +3580,7 @@ You know, I think you're a very handsome man.
 
 896
 01:25:09,660 --> 01:25:11,130
-Sherry, please get up, will you?
+शेरी, कृपया get up, will you?
 
 897
 01:25:11,255 --> 01:25:14,190
@@ -3612,7 +3612,7 @@ It's all है ना, Daddy.
 
 904
 01:25:41,200 --> 01:25:42,300
-I'm माफ़ करना, baby.
+माफ़ कीजिए, baby.
 
 905
 01:25:44,790 --> 01:25:46,520
@@ -3628,11 +3628,11 @@ I can still feel you, Daddy.
 
 908
 01:26:14,040 --> 01:26:15,960
-I don't know whether to cry or get a heart on.
+मुझे नहीं पता whether to cry or get a heart on.
 
 909
 01:27:23,100 --> 01:27:24,100
-Mom.
+माँ।
 
 910
 01:27:25,030 --> 01:27:26,030
@@ -3648,7 +3648,7 @@ Sh.
 
 913
 01:29:24,290 --> 01:29:25,580
-Mom will hear you.
+माँ will hear you.
 
 914
 01:30:09,130 --> 01:30:09,570

@@ -29,7 +29,7 @@ EN: Yes, you can do that.
 HI: हाँ, you can do that.
 
 EN: Ooh, that's...
-HI: ओहो, that's...
+HI: ओह, that's...
 
 EN: What do you believe, sweetheart?
 HI: क्या do you believe, sweetheart?
@@ -38,7 +38,7 @@ EN: I'm going to get you.
 HI: मैं going to get you.
 
 EN: I think you're making her feel really good at Uncle Joe.
-HI: I think you're making her feel really शाबाश at अंकल जो.
+HI: I think you're making her feel सच में शाबाश at अंकल जो.
 
 EN: I think we're good.
 HI: I think we're शाबाश.

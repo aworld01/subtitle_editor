@@ -1,3 +1,17 @@
+
+
+Mom
+माँ
+
+Honey
+जान
+
+What?
+क्या?
+
+Hello 
+नमस्ते
+
 Well,
 खैर,
 
@@ -7,11 +21,20 @@ Fuck.
 Why?
 क्यों?
 
+See
+देखो
+
 Nothing.
 कुछ नहीं।
 
 Look.
 देखो।
+
+Yes
+हाँ
+
+Yeah
+हाँ 
 
 No.
 नहीं।
@@ -21,4 +44,39 @@ Wow.
 
 Good.
 शाबाश।
+
+Please
+कृपया
+
+Hi.
+नमस्ते।
+
+Bitch.
+कुतिया।
+
+Listen
+सुनो
+
+Really
+सच में
+
+Of course.
+बिल्कुल।
+
+Okay.
+ठीक है।
+
+Stop.
+रुको।
+
+Faster.
+और तेज़।
+
+Maybe.
+शायद।
+
+Right?
+है ना?
+
+
 
