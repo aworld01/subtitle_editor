@@ -1,3 +1,6 @@
+EN: You know, I feel like the novelty has worn off.
+HI: You know, मुझे लगता है कि अब नयापन खत्म हो गया है.
+
 EN: That's what I'm doing.
 HI: That's क्या मैं doing.
 
@@ -10,18 +13,6 @@ HI: क्या are you trying to do?
 EN: Stay on the clear.
 HI: जारी रखो the clear.
 
-EN: Oh my gosh, I'm gonna tell ya.
-HI: हे भगवान, मैं gonna tell ya.
-
-EN: Oh my gosh, Uncle Julian.
-HI: हे भगवान, Uncle Julian.
-
-EN: Yeah, you like that crap, don't you?
-HI: हाँ, तुम्हें वह पसंद है crap, don't you?
-
-EN: Oh my goodness.
-HI: हे भग goodness.
-
 EN: Yes, you have some auto test.
 HI: हाँ, you have some auto test.
 
@@ -31,8 +22,8 @@ HI: हाँ, you can do that.
 EN: Ooh, that's...
 HI: ओह, that's...
 
-EN: What do you believe, sweetheart?
-HI: क्या do you believe, sweetheart?
+EN: Ganon and Jon.
+HI: Ganon और Jon.
 
 EN: I'm going to get you.
 HI: मैं going to get you.
@@ -40,18 +31,15 @@ HI: मैं going to get you.
 EN: I think you're making her feel really good at Uncle Joe.
 HI: I think you're making her feel सच में शाबाश at अंकल जो.
 
-EN: I think we're good.
-HI: I think we're शाबाश.
+EN: Yeah, I feels so good.
+HI: हाँ, I feels बहुत अच्छा.
 
 EN: Uncle Joe, are you going to come for me?
 HI: अंकल जो, are you going to come for me?
 
+EN: Yes Oh, if you girls are going to share it.
+HI: हाँ ओह, if you girls are going to share it.
+
 EN: I'm going to taste it.
 HI: मैं going to taste it.
-
-EN: Oh, jegoerviris lift!
-HI: ओह, jegoerviris lift!
-
-EN: That's a good horch.
-HI: That's a शाबाश horch.
 
