@@ -28,6 +28,15 @@ What was I supposed to do?
 I know very well who you are.
 मैं अच्छी तरह जानता हूँ कि तुम कौन हो।
 
+Have you been missing?
+क्या तुम्हें याद आती थी?
+
+You know
+तुम्हें पता है
+
+That's why
+इसीलिए
+
 Oh, fuck.
 धत्त तेरी की!
 
@@ -106,9 +115,6 @@ It's okay.
 We're here for you.
 हम तुम्हारे साथ हैं।
 
-Thank you.
-शुक्रिया।
-
 A little bit faster।
 थोड़ा और तेज़।
 
@@ -126,9 +132,6 @@ I'm sorry.
 
 Thanks a lot!
 बहुत-बहुत धन्यवाद!
-
-Thank you.
-धन्यवाद।
 
 I love it.
 यह मुझे बहुत पसंद है।

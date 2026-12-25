@@ -1,8 +1,14 @@
 And
 और
 
+So
+तो
+
 Mom
 माँ
+
+Here
+यहाँ
 
 Honey
 जान
@@ -10,7 +16,7 @@ Honey
 What?
 क्या?
 
-Hello 
+Hello
 नमस्ते
 
 Well,
@@ -38,7 +44,7 @@ Yes
 हाँ
 
 Yeah
-हाँ 
+हाँ
 
 No.
 नहीं।
@@ -81,6 +87,4 @@ Maybe.
 
 Right?
 है ना?
-
-
 
